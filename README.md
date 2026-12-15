@@ -1,2 +1,2 @@
 ﻿# belajar_collab_GIT
-[Abdul Fattah] - [Jakarta]
+*Abdul fattah - Jakarta
